@@ -4,4 +4,4 @@
 	branch = HEAD
 [submodule "TheOpenAIR"]
 	path = TheOpenAIR
-	url = https://github.com/cran/TheOpenAIR
+	url = https://github.com/umatter/openair
